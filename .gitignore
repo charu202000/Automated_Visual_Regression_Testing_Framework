@@ -1,0 +1,14 @@
+#Maven build files
+target/
+*.class
+
+# IDE files
+.idea/
+*.iml
+.classpath
+.project
+.settings/
+
+# OS/Log Files
+*.log
+.DS_Store
